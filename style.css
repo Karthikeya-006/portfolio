@@ -1,0 +1,356 @@
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ===================== COMMON ===================== */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 60px;
+    color: #00ffc3;
+}
+
+/* ===================== NAV ===================== */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.nav-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #00ffc3;
+    object-fit: cover;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+}
+
+.nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #00ffc3;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* ===================== HEADER ===================== */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80vh;
+}
+
+.header-text {
+    flex: 1;
+}
+
+.role {
+    color: #00ffc3;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.header-text h1 {
+    font-size: 56px;
+    line-height: 1.2;
+}
+
+.header-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00ffc3;
+    box-shadow: 0 0 25px rgba(0, 255, 195, 0.4);
+}
+
+/* ===================== ABOUT ===================== */
+#about {
+    background: #0a0a0a;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-links {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-link {
+    padding: 12px 28px;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.social-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.linkedin { background: #0077b5; }
+.github { background: #333; }
+.resume { background: #ff004f; }
+
+/* ===================== EXPERIENCE ===================== */
+.experience-section {
+    background: #000;
+}
+
+.experience-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.experience-card {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.06),
+        rgba(255, 255, 255, 0.02)
+    );
+    padding: 35px;
+    border-radius: 16px;
+    border-left: 5px solid #00ffc3;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0, 255, 195, 0.25);
+}
+
+.experience-card h3 {
+    color: #00ffc3;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.experience-card p {
+    color: #ccc;
+    font-size: 15.5px;
+    line-height: 1.6;
+}
+
+/* ===================== SKILLS ===================== */
+.skills-section {
+    background: #0a0a0a;
+}
+
+.skill-category {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.skill-category h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #00ffc3;
+}
+
+.skill-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-item i {
+    font-size: 60px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon-item span {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.icon-item i:hover {
+    transform: scale(1.2);
+    color: #00ffc3 !important;
+}
+
+/* ===================== CONTACT ===================== */
+.contact-section {
+    background-color: #000;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 30px;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background-color: #0a0a0a;
+    color: white;
+    font-size: 16px;
+}
+
+.btn-submit {
+    padding: 14px 40px;
+    font-size: 17px;
+    font-weight: bold;
+    background-color: #00ffc3;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+}
+
+.btn-submit:hover {
+    background-color: #ff004f;
+    color: white;
+}
+
+/* ===================== FOOTER ===================== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 992px) {
+    .experience-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .header-text h1 {
+        font-size: 40px;
+    }
+
+    .profile-pic {
+        width: 220px;
+        height: 220px;
+        margin-top: 30px;
+    }
+
+    .about-links {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+    .experience-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .icon-item i {
+        font-size: 45px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .btn-submit {
+        width: 100%;
+    }
+}
